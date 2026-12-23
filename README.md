@@ -1,43 +1,31 @@
-# Olá, eu sou João Victor 👋
+# Olá, eu sou João Victor! 👋
 
-Sou desenvolvedor Full Stack em formação, com experiência prática na criação e publicação de aplicações web completas. Desenvolvo interfaces responsivas, APIs, autenticação, bancos de dados e sistemas executados em servidores.
+Desenvolvedor Back-end em formação e estudante de 
+Técnico em Informática no Senac.
 
-## 💻 Tecnologias
+Tenho conhecimentos em desenvolvimento de aplicações,
+APIs REST, bancos de dados relacionais e versionamento
+de código.
 
-### Front-end
+## 💻 Tecnologias e ferramentas
 
-- React
-- Next.js
-- TypeScript
-- Tailwind CSS
+- Java | Node.js | PHP
+- MySQL
+- HTML | CSS | JavaScript
+- Git | GitHub | Postman
 
-### Back-end
+## 📚 Atualmente estudando
 
-- Node.js
-- NestJS
-- Fastify
-- APIs REST
-- JWT
+- Desenvolvimento Back-end
+- Programação Orientada a Objetos
+- Engenharia de Software
 
-### Dados e infraestrutura
+## 🚀 Projetos em destaque
 
-- PostgreSQL
-- Prisma
-- Redis e BullMQ
-- Docker e Docker Compose
-- Caddy
-- Git e GitHub
+- Conversor de horários em Java
+- Sistema de gerenciamento de usuários com Java e MySQL
+- API REST com Node.js e MySQL
 
-## 🚀 Projeto em destaque
+## 🔗 Contato
 
-### Navalha
-
-Plataforma Full Stack para gestão e agendamento em barbearias. O sistema possui autenticação, gerenciamento de barbearias, profissionais, serviços e horários, agendamentos, lista de espera, painéis de gestão e processamento assíncrono de tarefas.
-
-🔗 [Acessar o Navalha](https://navalha.89-116-186-129.sslip.io/)
-
-💻 [Ver o código-fonte](https://github.com/joaovictor-pesso/navalha)
-
-## 📫 Contato
-
-[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pesso-483b13340/)
+- [LinkedIn](https://www.linkedin.com/in/joaovictor-pesso)
